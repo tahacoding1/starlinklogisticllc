@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>StarLink Logistics — Fast & Reliable Auto Transport</title>
+    <meta name="description"
+        content="StarLink — Professional auto transport & logistics. Open trailer, enclosed transport, expedited shipping." />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="nav">
+        <div class="wrap">
+            <div class="brand">
+                <div class="logo">SL</div>
+                <div>
+                    <h1 style="margin:0">StarLink</h1>
+                    <div class="small muted">Auto Transport & Logistics</div>
+                </div>
+            </div>
+
+            <nav class="desktop">
+                <a href="#services">Services</a>
+                <a href="#testimonials">Clients</a>
+                <a href="#contact">Contact</a>
+                <a class="cta" href="#quote">Get a Quote</a>
+            </nav>
+
+            <button class="hamburger" onclick="toggleMobile()">☰</button>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="left">
+                <div class="eyebrow">FAST &amp; RELIABLE</div>
+                <h2>Trusted vehicle transport across the country — secure, timely and affordable.</h2>
+                <p>StarLink specializes in open trailer, enclosed transport and expedited shipping. We handle cars,
+                    motorcycles and heavy vehicles with professional tracking, insured transit and door-to-door
+                    delivery.</p>
+                <a class="primary-btn" href="#services">Explore Services</a>
+
+
+                <!-- NEW PHONE CARD -->
+                <div class="container" style="padding-left:0;padding-right:0">
+                    <div style="margin-top:26px;display:flex;gap:14px;align-items:center">
+                        <a href="tel:+1(302)342-3369" class="phone-card">
+                            <div class="phone-icon">📞</div>
+                            <div class="phone-text">
+                                <div class="call-now">Call Us Now</div>
+                                <div class="phone-number">+1(302)342-3369</div>
+                            </div>
+                    </div>
+                    </a>
+                </div>
+            </div>
+            <!-- END PHONE CARD -->
+
+            <aside class="quote-box" id="quote" aria-labelledby="get-quote">
+                <h3 id="get-quote">Get an Instant Quote</h3>
+                <form id="quoteForm" onsubmit="return handleQuote(event)">
+                    <div class="form-row">
+                        <input type="text" id="fromCity" placeholder="Pickup City or Zip" required />
+                        <input type="text" id="toCity" placeholder="Destination City or Zip" required />
+                    </div>
+                    <div class="form-row">
+                        <select id="transportType">
+                            <option value="open">Open Trailer</option>
+                            <option value="enclosed">Enclosed Transport</option>
+                            <option value="expedited">Expedited</option>
+                        </select>
+                        <input type="date" id="pickupDate" />
+                    </div>
+                    <div style="display:flex;gap:10px;align-items:center">
+                        <input type="number" id="vehicleCount" placeholder="# of Vehicles" min="1" value="1" />
+                        <button class="submit" type="submit">VEHICLE DETAILS →</button>
+                    </div>
+                </form>
+            </aside>
+        </section>
+
+        <div class="info-strip">
+            <div class="wrap">
+                <div class="info-item"><b>CALL CENTER</b><span>+1(302)342-3369</span></div>
+                <div class="info-item"><b>WORKING HOURS</b><span>Mon - Sat: 9AM - 6PM</span></div>
+                <div class="info-item"><b>OUR LOCATION</b><span>Austin, USA</span></div>
+            </div>
+        </div>
+
+        <section class="container">
+            <div class="grid-3">
+                <article class="card">
+                    <h3>How Car Transport Pricing Works</h3>
+                    <p class="small">Prices depend on distance, vehicle size, transport type and schedules. We provide
+                        transparent quotes including insurance and optional door-to-door service.</p>
+                </article>
+
+                <article class="card">
+                    <h4>Size &amp; Weight</h4>
+                    <p class="small">Longer, taller or heavier vehicles may require special handling and affect price.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h4>Shipping Distance</h4>
+                    <p class="small">Longer runs have higher base cost. Expedited services are charged separately.</p>
+                </article>
+            </div>
+
+            <section id="testimonials" class="testimonials" style="margin-top:24px;border-radius:12px;padding:24px">
+                <div class="clients-row">
+                    <div>
+                        <h3 style="margin:0">Clients That Trust Our Services</h3>
+                        <p class="small muted">Trusted by dealers and private customers across the country.</p>
+                    </div>
+                    <div class="client-logos" aria-hidden>
+                        <img alt="client" src="client1.jpg" />
+                        <img alt="client" src="client2.jpeg" />
+                        <img alt="client" src="client3.jpeg" />
+                    </div>
+                </div>
+
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px">
+                    <div class="card">
+                        <strong>Todd Crampton</strong>
+                        <p class="small">"Excellent communication and timely pickup. StarLink handled my auction vehicle
+                            with care and delivered without issues."</p>
+                    </div>
+                    <div class="card">
+                        <strong>Fayyda Drennan</strong>
+                        <p class="small">"Very professional service. The enclosed transport arrived on schedule and the
+                            car was immaculate."</p>
+                    </div>
+                </div>
+
+            </section>
+
+            <div class="stats" style="margin-top:28px">
+                <div class="stat">
+                    <div class="small">Satisfied Customers</div>
+                    <b>534,895+</b>
+                </div>
+                <div class="stat">
+                    <div class="small">Years Experience</div>
+                    <b>11+</b>
+                </div>
+                <div class="stat">
+                    <div class="small">Vehicles Delivered</div>
+                    <b>457,632+</b>
+                </div>
+            </div>
+
+            <h3 id="services" style="margin-top:32px">Our Services</h3>
+            <div class="services">
+                <div class="service-card">
+                    <h4>Open Trailer</h4>
+                    <p class="small">Most economical option. Door-to-door open carrier service for standard vehicles.
+                    </p>
+                    <a class="small" href="#">Read More →</a>
+                </div>
+                <div class="service-card">
+                    <h4>Enclosed Transport</h4>
+                    <p class="small">For classic or high-value vehicles needing added protection from weather and road
+                        debris.</p>
+                    <a class="small" href="#">Read More →</a>
+                </div>
+                <div class="service-card">
+                    <h4>Expedited Shipping</h4>
+                    <p class="small">Priority pickup and transit when you need faster delivery windows.</p>
+                    <a class="small" href="#">Read More →</a>
+                </div>
+            </div>
+
+            <div class="why" style="margin-top:26px">
+                <div style="display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+                    <div style="flex:1;min-width:260px">
+                        <h3>Why Choose StarLink?</h3>
+                        <p class="small muted">We combine experienced drivers, modern carrier network and insured
+                            shipping to deliver your vehicles safely.</p>
+                    </div>
+                    <div style="flex:1;min-width:260px">
+                        <div class="small">Reliable Services</div>
+                        <div class="progress"><i style="width:92%"></i></div>
+                        <div style="height:12px"></div>
+                        <div class="small">Secure Payment &amp; Tracking</div>
+                        <div class="progress"><i style="width:88%"></i></div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact-section" class="container" style="margin-top:40px; margin-bottom:40px;">
+            <h3 class="center" style="margin-bottom:24px;">Get in Touch</h3>
+            <div style="display:flex; gap:24px; flex-wrap:wrap; justify-content:space-between;">
+
+                <!-- Contact Form -->
+                <form id="contactForm" onsubmit="return handleContact(event)"
+                    style="flex:1; min-width:280px; max-width:500px; display:flex; flex-direction:column; gap:12px;">
+                    <input type="text" id="name" placeholder="Your Name" required
+                        style="padding:12px; border-radius:8px; border:1px solid #ccc;">
+                    <input type="email" id="email" placeholder="Your Email" required
+                        style="padding:12px; border-radius:8px; border:1px solid #ccc;">
+                    <input type="text" id="phone" placeholder="Phone Number" required
+                        style="padding:12px; border-radius:8px; border:1px solid #ccc;">
+                    <textarea id="message" rows="5" placeholder="Your Message" required
+                        style="padding:12px; border-radius:8px; border:1px solid #ccc;"></textarea>
+                    <button type="submit" class="primary-btn" style="align-self:flex-start;">Send Message</button>
+                </form>
+
+
+                <!-- Google Map -->
+                <div style="flex:1; min-width:280px; height:350px; border-radius:12px; overflow:hidden;">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d27564.94910835373!2d-97.77137196787375!3d30.2764453998397!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8644b5a09f79a589%3A0x4b5d42b7eafac86d!2sAustin%2C%20TX%2078701%2C%20USA!5e0!3m2!1sen!2s!4v1762618882593!5m2!1sen!2s"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+            </div>
+        </section>
+
+        <footer id="contact">
+            <div class="wrap">
+                <div style="flex:1;min-width:240px">
+                    <div style="display:flex;gap:12px;align-items:center">
+                        <div class="logo">SL</div>
+                        <div>
+                            <h3 style="margin:0">StarLink</h3>
+                            <div class="small muted">Auto Transport & Logistics</div>
+                        </div>
+                    </div>
+                    <p class="small muted" style="margin-top:12px">We make vehicle shipping dependable. Call or get a
+                        quote online.</p>
+                </div>
+
+                <div style="min-width:220px">
+                    <h4>Contact Info</h4>
+                    <div class="small">+1(302)342-3369</div>
+                    <div class="small">Austin, USA</div>
+                </div>
+
+                <div style="min-width:220px">
+                    <h4>Information</h4>
+                    <a class="small" href="#">Terms &amp; Conditions</a><br>
+                    <a class="small" href="#">Privacy Policy</a><br>
+                    <a class="small" href="#">About Us</a>
+                </div>
+
+                <div style="min-width:220px">
+                    <h4>Subscribe</h4>
+                    <form onsubmit="subscribe(event)">
+                        <input id="subEmail" type="email" placeholder="Email address"
+                            style="padding:10px;border-radius:8px;border:0;margin-bottom:8px;width:100%" required />
+                        <button
+                            style="padding:10px;background:var(--green);color:#fff;border:0;border-radius:8px;width:100%">Subscribe</button>
+                    </form>
+                </div>
+
+            </div>
+            <div
+                style="max-width:var(--max-w);margin:16px auto 0;padding:0 20px;color:rgba(255,255,255,0.45);font-size:13px">
+                © <span id="year"></span> StarLink. All rights reserved.</div>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
